@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Família Tamassia Marques</title>
+<meta name="claude:search" content="Árvore genealógica interativa em leque, só para leitura. Abra cada pessoa para ver história, família, fontes e notas; veja os documentos originais ampliados, a linha do tempo, o mapa dos lugares e um resumo em capítulos.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-view="tree">
+<main>
+  <section class="view on" id="v-tree"><canvas id="fan" class="grab" aria-label="Árvore genealógica em leque"></canvas></section>
+  <section class="view scroll" id="v-artifacts"><div id="gal"></div></section>
+  <section class="view scroll" id="v-timeline"><div id="tl"><div id="tlin"></div></div></section>
+  <section class="view" id="v-places"><canvas id="map" class="grab" aria-label="Mapa dos lugares da família"></canvas><div id="cred">Natural Earth · Wikidata</div></section>
+  <section class="view scroll" id="v-summary"><div id="marks"></div><div id="sum"><article id="sumin"></article></div></section>
+</main>
+<div class="fade t"></div><div class="fade b"></div>
+<div class="pill" id="brand"><button aria-haspopup="menu"><span id="bname">Árvore da Família</span></button></div>
+<div class="pill" id="sub" hidden></div>
+<div class="pill" id="search"><button aria-label="Buscar"></button></div>
+<div class="pill round" id="add"><button aria-label="Adicionar"></button></div>
+<nav class="pill" id="nav"></nav>
+<div id="tools"></div>
+<div id="tip" hidden></div>
+<aside id="panel" aria-label="Detalhes"></aside>
+<div id="viewer" role="dialog" aria-label="Documento"></div>
+<div id="cmd" hidden></div>
+<div id="toast" role="status" hidden></div>
+<input type="file" id="file" hidden>
+<script src="data/mapa.js"></script>
+<script src="data/familia.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
